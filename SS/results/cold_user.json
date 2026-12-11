@@ -1,0 +1,62 @@
+{
+ "1": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.130422905566229,
+  "Content-based (tags)": 0.03747994274286703,
+  "User-based kNN": 0.11734735472834602,
+  "Item-based kNN": 0.08979549504090906,
+  "Hybrid (classic)": 0.0985303929931492,
+  "Two-Tower": 0.10937649548397872,
+  "Two-Tower (dropout only)": 0.07710637535710785
+ },
+ "3": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.15216072432392122,
+  "Content-based (tags)": 0.06726836476732125,
+  "User-based kNN": 0.15373299031060164,
+  "Item-based kNN": 0.14575948156636834,
+  "Hybrid (classic)": 0.1548111118009087,
+  "Two-Tower": 0.15887019056846505,
+  "Two-Tower (dropout only)": 0.13552442353733685
+ },
+ "5": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.15970003527651158,
+  "Content-based (tags)": 0.07993871222473227,
+  "User-based kNN": 0.16875099718401473,
+  "Item-based kNN": 0.165854479299173,
+  "Hybrid (classic)": 0.1811369854868365,
+  "Two-Tower": 0.1757656198934596,
+  "Two-Tower (dropout only)": 0.15868919651022098
+ },
+ "10": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.16204823825406942,
+  "Content-based (tags)": 0.0993229143829681,
+  "User-based kNN": 0.183209811012747,
+  "Item-based kNN": 0.18374659884171546,
+  "Hybrid (classic)": 0.20427288710409536,
+  "Two-Tower": 0.19919343257597416,
+  "Two-Tower (dropout only)": 0.1915607840276602
+ },
+ "20": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.16796676699013766,
+  "Content-based (tags)": 0.11118458403582195,
+  "User-based kNN": 0.19931171942926212,
+  "Item-based kNN": 0.19630059089665078,
+  "Hybrid (classic)": 0.2204445949603789,
+  "Two-Tower": 0.21431256831578765,
+  "Two-Tower (dropout only)": 0.21171813921750945
+ },
+ "34": {
+  "Popularity": 0.07961678650072818,
+  "Co-listened (heuristic)": 0.17020278515596354,
+  "Content-based (tags)": 0.12054482866410694,
+  "User-based kNN": 0.20582779222618525,
+  "Item-based kNN": 0.19944532980242918,
+  "Hybrid (classic)": 0.2260631663040899,
+  "Two-Tower": 0.2213657674808481,
+  "Two-Tower (dropout only)": 0.22364105917098284
+ }
+}

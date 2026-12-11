@@ -1,0 +1,91 @@
+{
+ "classic_tuning_val_ndcg10": {
+  "colisten_seeds=1": 0.11511866686741017,
+  "colisten_seeds=3": 0.12155603382023826,
+  "colisten_seeds=5": 0.12232385369027389,
+  "userknn_k=20_alpha=0.0": 0.14341312794532066,
+  "userknn_k=20_alpha=1.0": 0.14487805872226037,
+  "userknn_k=50_alpha=0.0": 0.14342239721318276,
+  "userknn_k=50_alpha=1.0": 0.14796528104286732,
+  "userknn_k=100_alpha=0.0": 0.14153725154246735,
+  "userknn_k=100_alpha=1.0": 0.14723621268973672,
+  "userknn_k=200_alpha=0.0": 0.13493001265294072,
+  "userknn_k=200_alpha=1.0": 0.14167268374591674,
+  "itemknn_k=20_shrink=0.0": 0.1134888111814405,
+  "itemknn_k=20_shrink=10.0": 0.13767473809543398,
+  "itemknn_k=20_shrink=30.0": 0.13021766672527155,
+  "itemknn_k=50_shrink=0.0": 0.12432312177308685,
+  "itemknn_k=50_shrink=10.0": 0.14164304749779932,
+  "itemknn_k=50_shrink=30.0": 0.13367572735081018,
+  "itemknn_k=100_shrink=0.0": 0.1343531023943416,
+  "itemknn_k=100_shrink=10.0": 0.1433701823568359,
+  "itemknn_k=100_shrink=30.0": 0.13523555922297978
+ },
+ "classic_best": {
+  "colisten": "5",
+  "userknn": "(50, 1.0)",
+  "itemknn": "(100, 10.0)"
+ },
+ "hybrid_best_weights(item,content,user)": [
+  0.3,
+  0.5,
+  0.2
+ ],
+ "twotower_grid": [
+  {
+   "cfg": {
+    "temperature": 0.05,
+    "hist_drop": 0.3
+   },
+   "val_ndcg10": 0.1468010856384807,
+   "best_epoch": 4
+  },
+  {
+   "cfg": {
+    "temperature": 0.1,
+    "hist_drop": 0.3
+   },
+   "val_ndcg10": 0.1522396836923583,
+   "best_epoch": 4
+  },
+  {
+   "cfg": {
+    "temperature": 0.2,
+    "hist_drop": 0.3
+   },
+   "val_ndcg10": 0.1501515519859499,
+   "best_epoch": 14
+  },
+  {
+   "cfg": {
+    "temperature": 0.1,
+    "hist_drop": 0.5
+   },
+   "val_ndcg10": 0.1515788521349173,
+   "best_epoch": 4
+  },
+  {
+   "cfg": {
+    "temperature": 0.1,
+    "hist_drop": 0.3,
+    "hist_aug": "truncate"
+   },
+   "val_ndcg10": 0.15901134767575575,
+   "best_epoch": 8
+  }
+ ],
+ "ensemble_weight_grid": {
+  "0.0": 0.16310008158959938,
+  "0.1": 0.16502489680904503,
+  "0.2": 0.1668382261040684,
+  "0.3": 0.168438075157349,
+  "0.4": 0.1708145943668901,
+  "0.5": 0.17311625325209837,
+  "0.6": 0.1744818047047339,
+  "0.7": 0.17535293312229724,
+  "0.8": 0.17575526897268184,
+  "0.9": 0.1716825438183816,
+  "1.0": 0.15901134767575575
+ },
+ "ensemble_best_weight_twotower": 0.8
+}

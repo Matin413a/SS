@@ -1,0 +1,362 @@
+{
+ "1525": {
+  "history_top": [
+   "Superbus",
+   "Lady Gaga",
+   "Kylie Minogue",
+   "Kate Nash",
+   "Ladyhawke",
+   "Lily Allen"
+  ],
+  "Popularity": [
+   "Avril Lavigne",
+   "Muse",
+   "Radiohead",
+   "Beyoncé",
+   "Coldplay"
+  ],
+  "Item-based kNN": [
+   "Beyoncé",
+   "Avril Lavigne",
+   "P!nk",
+   "Shakira",
+   "Black Eyed Peas"
+  ],
+  "Content-based (tags)": [
+   "Little Boots",
+   "Two Door Cinema Club",
+   "Uh Huh Her",
+   "Ladyhawke",
+   "Gwen Stefani"
+  ],
+  "Two-Tower": [
+   "Florence + the Machine",
+   "Little Boots",
+   "Duffy",
+   "Avril Lavigne",
+   "The Pretty Reckless"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Florence + the Machine",
+   "Avril Lavigne",
+   "Little Boots",
+   "Beyoncé",
+   "P!nk"
+  ]
+ },
+ "1191": {
+  "history_top": [
+   "Kelly Rowland",
+   "Mariah Carey",
+   "Beyoncé",
+   "Amerie",
+   "Christina Aguilera",
+   "LeToya"
+  ],
+  "Popularity": [
+   "Britney Spears",
+   "The Beatles",
+   "Katy Perry",
+   "Madonna",
+   "Avril Lavigne"
+  ],
+  "Item-based kNN": [
+   "Britney Spears",
+   "Katy Perry",
+   "The Pussycat Dolls",
+   "Madonna",
+   "Kylie Minogue"
+  ],
+  "Content-based (tags)": [
+   "Destiny's Child",
+   "TLC",
+   "Toni Braxton",
+   "Macy Gray",
+   "Sabrina Washington"
+  ],
+  "Two-Tower": [
+   "Toni Braxton",
+   "Janet Jackson",
+   "Aaliyah",
+   "The Pussycat Dolls",
+   "Destiny's Child"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Janet Jackson",
+   "The Pussycat Dolls",
+   "Toni Braxton",
+   "Destiny's Child",
+   "Kylie Minogue"
+  ]
+ },
+ "885": {
+  "history_top": [
+   "Madonna",
+   "ABBA",
+   "Blondie",
+   "Agnetha Fältskog",
+   "Frida",
+   "Mamma Mia! Cast"
+  ],
+  "Popularity": [
+   "The Beatles",
+   "Rihanna",
+   "Katy Perry",
+   "Christina Aguilera",
+   "Avril Lavigne"
+  ],
+  "Item-based kNN": [
+   "Rihanna",
+   "Christina Aguilera",
+   "Beyoncé",
+   "Kylie Minogue",
+   "Katy Perry"
+  ],
+  "Content-based (tags)": [
+   "Kylie Minogue",
+   "Robyn",
+   "Paula Abdul",
+   "Kim Wilde",
+   "Bananarama"
+  ],
+  "Two-Tower": [
+   "Kylie Minogue",
+   "Bee Gees",
+   "Céline Dion",
+   "Alizée",
+   "Modern Talking"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Kylie Minogue",
+   "Rihanna",
+   "Beyoncé",
+   "Cyndi Lauper",
+   "Christina Aguilera"
+  ]
+ },
+ "42": {
+  "history_top": [
+   "Anahí",
+   "Rihanna",
+   "RBD",
+   "Dulce María",
+   "Lady Gaga",
+   "Miley Cyrus"
+  ],
+  "Popularity": [
+   "The Beatles",
+   "Madonna",
+   "Avril Lavigne",
+   "Muse",
+   "Paramore"
+  ],
+  "Item-based kNN": [
+   "Avril Lavigne",
+   "Shakira",
+   "P!nk",
+   "Miley Cyrus",
+   "Jennifer Lopez"
+  ],
+  "Content-based (tags)": [
+   "Jennifer Lopez",
+   "Shakira",
+   "Ricky Martin",
+   "Gwen Stefani",
+   "Nelly Furtado"
+  ],
+  "Two-Tower": [
+   "Shakira",
+   "Jennifer Lopez",
+   "Reik",
+   "Mariah Carey",
+   "Pitty"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Jennifer Lopez",
+   "Shakira",
+   "P!nk",
+   "Mariah Carey",
+   "Miley Cyrus"
+  ]
+ },
+ "973": {
+  "history_top": [
+   "Bright Eyes",
+   "Interpol",
+   "Belle and Sebastian",
+   "CocoRosie",
+   "Antony and the Johnsons",
+   "Placebo"
+  ],
+  "Popularity": [
+   "Lady Gaga",
+   "Britney Spears",
+   "The Beatles",
+   "Rihanna",
+   "Katy Perry"
+  ],
+  "Item-based kNN": [
+   "Radiohead",
+   "The Beatles",
+   "Muse",
+   "Arcade Fire",
+   "Arctic Monkeys"
+  ],
+  "Content-based (tags)": [
+   "Bat for Lashes",
+   "PJ Harvey",
+   "Dr. Dog",
+   "David Usher",
+   "The Last Shadow Puppets"
+  ],
+  "Two-Tower": [
+   "Zoé",
+   "The Kills",
+   "Yeah Yeah Yeahs",
+   "Morningwood",
+   "The Smashing Pumpkins"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Radiohead",
+   "Yeah Yeah Yeahs",
+   "The Strokes",
+   "Arctic Monkeys",
+   "PJ Harvey"
+  ]
+ },
+ "1518": {
+  "history_top": [
+   "Legião Urbana",
+   "Sigur Rós",
+   "Death Cab for Cutie",
+   "O Teatro Mágico",
+   "Los Hermanos",
+   "Yann Tiersen"
+  ],
+  "Popularity": [
+   "Lady Gaga",
+   "Britney Spears",
+   "Katy Perry",
+   "Madonna",
+   "Christina Aguilera"
+  ],
+  "Item-based kNN": [
+   "Paramore",
+   "Coldplay",
+   "Arctic Monkeys",
+   "The Strokes",
+   "Lady Gaga"
+  ],
+  "Content-based (tags)": [
+   "Móveis Coloniais de Acaju",
+   "Mombojó",
+   "Mallu Magalhães",
+   "Skank",
+   "Djavan"
+  ],
+  "Two-Tower": [
+   "Paramore",
+   "John Mayer",
+   "Coldplay",
+   "Arctic Monkeys",
+   "The Strokes"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Coldplay",
+   "Paramore",
+   "Arctic Monkeys",
+   "The Strokes",
+   "Kings of Leon"
+  ]
+ },
+ "1264": {
+  "history_top": [
+   "Domain",
+   "Mystic Prophecy",
+   "Grave Digger",
+   "Def Leppard",
+   "Airbourne",
+   "Rainbow"
+  ],
+  "Popularity": [
+   "Lady Gaga",
+   "Britney Spears",
+   "The Beatles",
+   "Rihanna",
+   "Katy Perry"
+  ],
+  "Item-based kNN": [
+   "Black Sabbath",
+   "Deep Purple",
+   "Judas Priest",
+   "Whitesnake",
+   "Alice Cooper"
+  ],
+  "Content-based (tags)": [
+   "Elf",
+   "ANew Revolution",
+   "The Quireboys",
+   "AB/CD",
+   "Hypnogaja"
+  ],
+  "Two-Tower": [
+   "W.A.S.P.",
+   "Whitesnake",
+   "Helloween",
+   "Skid Row",
+   "Poison"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Whitesnake",
+   "Judas Priest",
+   "Skid Row",
+   "W.A.S.P.",
+   "Scorpions"
+  ]
+ },
+ "540": {
+  "history_top": [
+   "Taylor Swift",
+   "All Time Low",
+   "Miley Cyrus",
+   "Selena Gomez & the Scene",
+   "Justin Bieber",
+   "Paramore"
+  ],
+  "Popularity": [
+   "Lady Gaga",
+   "Britney Spears",
+   "The Beatles",
+   "Rihanna",
+   "Katy Perry"
+  ],
+  "Item-based kNN": [
+   "Avril Lavigne",
+   "Katy Perry",
+   "Britney Spears",
+   "Rihanna",
+   "Lady Gaga"
+  ],
+  "Content-based (tags)": [
+   "Boys Like Girls",
+   "Plain White T's",
+   "Avril Lavigne",
+   "Panic! At the Disco",
+   "The All-American Rejects"
+  ],
+  "Two-Tower": [
+   "Boys Like Girls",
+   "Demi Lovato",
+   "The Maine",
+   "Avril Lavigne",
+   "Owl City"
+  ],
+  "Ensemble + MMR (lambda=0.8)": [
+   "Avril Lavigne",
+   "Demi Lovato",
+   "Boys Like Girls",
+   "Katy Perry",
+   "The Pretty Reckless"
+  ]
+ }
+}

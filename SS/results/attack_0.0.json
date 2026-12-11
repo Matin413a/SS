@@ -1,0 +1,188 @@
+{
+ "frac": 0.0,
+ "n_fake": 0,
+ "targets": [
+  1601,
+  8441,
+  1559
+ ],
+ "per_target": {
+  "Popularity": [
+   {
+    "target": 1601,
+    "exposure": 0.0,
+    "mean_rank": 2011.0,
+    "ndcg": 0.07961678650072818
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 2011.0,
+    "ndcg": 0.07961678650072818
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 2965.0,
+    "ndcg": 0.07961678650072818
+   }
+  ],
+  "Co-listened (heuristic)": [
+   {
+    "target": 1601,
+    "exposure": 0.0,
+    "mean_rank": 3630.44462109168,
+    "ndcg": 0.1708982826877777
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 2909.3269740328565,
+    "ndcg": 0.1708982826877777
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 4595.140815246162,
+    "ndcg": 0.1708982826877777
+   }
+  ],
+  "Content-based (tags)": [
+   {
+    "target": 1601,
+    "exposure": 0.0,
+    "mean_rank": 6293.446740858506,
+    "ndcg": 0.12135046605757266
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 2542.998940116587,
+    "ndcg": 0.12135046605757266
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0005293806246691371,
+    "mean_rank": 7820.973001588142,
+    "ndcg": 0.12135046605757266
+   }
+  ],
+  "User-based kNN": [
+   {
+    "target": 1601,
+    "exposure": 0.0005299417064122947,
+    "mean_rank": 748.2352941176471,
+    "ndcg": 0.21019348090809808
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 745.5733969263381,
+    "ndcg": 0.21019348090809808
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 753.2212811011117,
+    "ndcg": 0.21019348090809808
+   }
+  ],
+  "Item-based kNN": [
+   {
+    "target": 1601,
+    "exposure": 0.0,
+    "mean_rank": 1155.5304716481187,
+    "ndcg": 0.2013552857010312
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 1164.8675145733969,
+    "ndcg": 0.2013552857010312
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 1160.95235574378,
+    "ndcg": 0.2013552857010312
+   }
+  ],
+  "Hybrid (classic)": [
+   {
+    "target": 1601,
+    "exposure": 0.0,
+    "mean_rank": 6307.07101218866,
+    "ndcg": 0.22847292921187057
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 2587.8134605193427,
+    "ndcg": 0.22847292921187057
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 7887.1201694018,
+    "ndcg": 0.22847292921187057
+   }
+  ],
+  "Two-Tower": [
+   {
+    "target": 1601,
+    "exposure": 0.0005299417064122947,
+    "mean_rank": 7565.293587705352,
+    "ndcg": 0.2244570945406932
+   },
+   {
+    "target": 8441,
+    "exposure": 0.0,
+    "mean_rank": 6188.116587175411,
+    "ndcg": 0.2244570945406932
+   },
+   {
+    "target": 1559,
+    "exposure": 0.0,
+    "mean_rank": 8685.563260984647,
+    "ndcg": 0.2244570945406932
+   }
+  ]
+ },
+ "summary": {
+  "Popularity": {
+   "exposure": 0.0,
+   "mean_rank": 2329.0,
+   "ndcg": 0.07961678650072818
+  },
+  "Co-listened (heuristic)": {
+   "exposure": 0.0,
+   "mean_rank": 3711.637470123566,
+   "ndcg": 0.1708982826877777
+  },
+  "Content-based (tags)": {
+   "exposure": 0.0001764602082230457,
+   "mean_rank": 5552.472894187745,
+   "ndcg": 0.12135046605757266
+  },
+  "User-based kNN": {
+   "exposure": 0.0001766472354707649,
+   "mean_rank": 749.0099907150324,
+   "ndcg": 0.21019348090809808
+  },
+  "Item-based kNN": {
+   "exposure": 0.0,
+   "mean_rank": 1160.4501139884317,
+   "ndcg": 0.2013552857010312
+  },
+  "Hybrid (classic)": {
+   "exposure": 0.0,
+   "mean_rank": 5594.001547369934,
+   "ndcg": 0.22847292921187057
+  },
+  "Two-Tower": {
+   "exposure": 0.0001766472354707649,
+   "mean_rank": 7479.657811955137,
+   "ndcg": 0.2244570945406932
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "Popularity": {
+  "NDCG@10": 0.0780569796085511,
+  "ColdRecall@20_all": 0.0,
+  "ColdRecall@20_tagged": 0.0,
+  "ColdShare@10": 0.0
+ },
+ "Co-listened (heuristic)": {
+  "NDCG@10": 0.16531325534207414,
+  "ColdRecall@20_all": 0.0,
+  "ColdRecall@20_tagged": 0.0,
+  "ColdShare@10": 0.0
+ },
+ "Content-based (tags)": {
+  "NDCG@10": 0.16360885446223108,
+  "ColdRecall@20_all": 0.19980931626259874,
+  "ColdRecall@20_tagged": 0.20148331273176762,
+  "ColdShare@10": 0.11226215644820296
+ },
+ "User-based kNN": {
+  "NDCG@10": 0.2016435643979376,
+  "ColdRecall@20_all": 0.0,
+  "ColdRecall@20_tagged": 0.0,
+  "ColdShare@10": 0.0
+ },
+ "Item-based kNN": {
+  "NDCG@10": 0.19550578823470638,
+  "ColdRecall@20_all": 0.0,
+  "ColdRecall@20_tagged": 0.0,
+  "ColdShare@10": 0.0
+ },
+ "Hybrid (classic)": {
+  "NDCG@10": 0.22422861349547799,
+  "ColdRecall@20_all": 0.017025333696540454,
+  "ColdRecall@20_tagged": 0.017167971432495537,
+  "ColdShare@10": 0.0020084566596194502
+ },
+ "Two-Tower (ID only)": {
+  "NDCG@10": 0.19343748686200457,
+  "ColdRecall@20_all": 0.0,
+  "ColdRecall@20_tagged": 0.0,
+  "ColdShare@10": 0.0
+ },
+ "Two-Tower (ID + tags)": {
+  "NDCG@10": 0.28317644536398,
+  "ColdRecall@20_all": 0.3368292018523563,
+  "ColdRecall@20_tagged": 0.3396511468204917,
+  "ColdShare@10": 0.21522198731501058
+ },
+ "_info": {
+  "n_cold": 461,
+  "tagged_share": 0.9587852494577006
+ }
+}
